@@ -1,6 +1,6 @@
-export class EmptyBagError extends Error {
-    constructor(message = "Cannot draw from an empty bag") {
+export class NoAttemptsLeftError extends Error {
+    constructor(message = "No attempts left") {
         super(message)
-        this.name = "EmptyBagError"
+        this.name = "NoAttemptsLeftError"
     }
 }
