@@ -3,6 +3,9 @@ import { resolveRandomIntGenerator } from "./random-int-generator"
 import { describeType } from "./describe-type"
 import { NoAttemptsLeftError } from "./errors"
 
+export * from "./types"
+export * from "./errors"
+
 const validateTotalAttempts = (
     totalAttempts: unknown
 ) => {
@@ -17,6 +20,15 @@ const validateTotalAttempts = (
     }
 }
 
+/**
+ * Creates a "1 in N" chance that is guaranteed to hit exactly once within `totalAttempts` attempts.
+ *
+ * @param totalAttempts - Positive safe integer.
+ * @param randomIntGenerator - Optional. Receives `maxInclusive` and must return an integer
+ * from `0` to `maxInclusive`, both included. Defaults to a `Math.random`-based generator.
+ * @throws {TypeError} If `totalAttempts` is not a number or `randomIntGenerator` is not a function.
+ * @throws {RangeError} If `totalAttempts` is not a positive safe integer.
+ */
 export const oneIn = (
     totalAttempts: number,
     randomIntGenerator?: RandomIntGenerator

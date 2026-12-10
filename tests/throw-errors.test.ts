@@ -1,6 +1,5 @@
-import { NoAttemptsLeftError } from "../src/errors"
+import { oneIn, NoAttemptsLeftError } from "../dist"
 import { expect, test } from "bun:test"
-import { oneIn } from "../src"
 
 test("Must throw TypeError when totalAttempts is not a number", () => {
     try {

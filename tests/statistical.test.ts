@@ -1,6 +1,6 @@
 import { randomIntUpTo } from "random-int-up-to"
 import { expect, test } from "bun:test"
-import { oneIn } from "../src"
+import { oneIn } from "../dist"
 
 type Generator = (maxInclusive: number) => number
 
