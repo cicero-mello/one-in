@@ -48,6 +48,8 @@ type GuaranteedChance = {
 
 ## Tips
 
+- **Need to draw items from a list?** Use [`shuffle-bag`](https://www.npmjs.com/package/shuffle-bag) instead.
+
 - **Need security?** Provide a secure generator as the second argument, e.g. [`random-int-up-to`](https://www.npmjs.com/package/random-int-up-to). The default one uses `Math.random()`, a deliberate choice since games usually value performance over security.
 
 ## Notes

@@ -1,6 +1,6 @@
 {
     "name": "one-in",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "description": "Controlled randomness for '1 in N' chances that are guaranteed to hit exactly once within N attempts.",
     "type": "module",
     "author": "Cícero Mello",
