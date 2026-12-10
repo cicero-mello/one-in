@@ -1,6 +1,6 @@
 {
     "name": "one-in",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "description": "Controlled randomness for '1 in N' chances that are guaranteed to hit exactly once within N attempts.",
     "type": "module",
     "author": "Cícero Mello",
@@ -25,27 +25,29 @@
     ],
     "repository": {
         "type": "git",
-        "url": "git+https://github.com/cicero-mello/random-int-up-to.git"
+        "url": "git+https://github.com/cicero-mello/one-in.git"
     },
     "bugs": {
-        "url": "https://github.com/cicero-mello/random-int-up-to/issues"
+        "url": "https://github.com/cicero-mello/one-in/issues"
     },
     "keywords": [
+        "one-in",
         "random",
-        "random-int",
-        "random-integer",
-        "random-number",
-        "crypto",
-        "secure-random",
-        "csprng",
-        "cryptographically-secure",
-        "getrandomvalues",
-        "web-crypto",
-        "rejection-sampling",
-        "modulo-bias",
-        "unbiased",
-        "uniform",
-        "typescript",
-        "zero-dependencies"
+        "randomness",
+        "controlled-randomness",
+        "pseudo-random-distribution",
+        "pity-timer",
+        "guaranteed",
+        "guaranteed-chance",
+        "chance",
+        "probability",
+        "rng",
+        "loot",
+        "drop-rate",
+        "critical-hit",
+        "bad-luck-protection",
+        "gamedev",
+        "game",
+        "typescript"
     ]
 }
